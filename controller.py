@@ -54,7 +54,7 @@ class RyuOpenNetMon(app_manager.RyuApp):
 		match = parser.OFPMatch()
 		actions = [parser.OFPActionOutput(ofproto.OFPP_CONTROLLER, ofproto.OFPCML_NO_BUFFER)]
 		self.add_flow(dp, 0, match, actions)
-		self.logger.info('=== Switch s%s da ket noi va cai Table-miss! ===', dp.id)
+		self.logger.info('Switch s%s da ket noi va cai luat  Table-miss', dp.id)
 
 	def add_flow(self, dp, priority, match, actions, cookie=0, idle_timeout=0):
 		ofproto = dp.ofproto
